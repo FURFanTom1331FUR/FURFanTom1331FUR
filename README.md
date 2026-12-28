@@ -15,7 +15,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/ny90s-divider.gif" alt="Зимний разделитель с мерцающими огнями" width="100%" />
+  <img src="assets/ny90s-divider.gif" alt="Сверкающая новогодняя гирлянда" width="100%" />
 </div>
 
 ## ❄️ Обо мне
@@ -31,7 +31,7 @@
 - 📼 Вайб **Японии 90-х**: неон, city pop, VHS-ностальгия
 
 <div align="center">
-  <img src="assets/ny90s-divider.gif" alt="Зимний разделитель с мерцающими огнями" width="100%" />
+  <img src="assets/ny90s-divider.gif" alt="Сверкающая новогодняя гирлянда" width="100%" />
 </div>
 
 ## 🛠️ Навыки
@@ -45,7 +45,7 @@
 ![Python](https://img.shields.io/badge/Python-learning-1C2541?style=for-the-badge&logo=python&logoColor=BDE6FA&labelColor=0B132B)
 
 <div align="center">
-  <img src="assets/ny90s-divider.gif" alt="Зимний разделитель с мерцающими огнями" width="100%" />
+  <img src="assets/ny90s-divider.gif" alt="Сверкающая новогодняя гирлянда" width="100%" />
 </div>
 
 ## 🎁 Разделы портфолио
@@ -61,7 +61,7 @@
 | 🚀 Мои проекты | [My-Projects](https://github.com/FURFanTom1331FUR/My-Projects) |
 
 <div align="center">
-  <img src="assets/ny90s-divider.gif" alt="Зимний разделитель с мерцающими огнями" width="100%" />
+  <img src="assets/ny90s-divider.gif" alt="Сверкающая новогодняя гирлянда" width="100%" />
 </div>
 
 ## 🎄 Проекты
@@ -115,7 +115,7 @@
 | [Startups](https://github.com/FURFanTom1331FUR/Startups) | Идеи, MVP и стартап-эксперименты |
 
 <div align="center">
-  <img src="assets/ny90s-divider.gif" alt="Зимний разделитель с мерцающими огнями" width="100%" />
+  <img src="assets/ny90s-divider.gif" alt="Сверкающая новогодняя гирлянда" width="100%" />
 </div>
 
 ## 📊 GitHub-статистика
@@ -128,7 +128,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/ny90s-divider.gif" alt="Зимний разделитель с мерцающими огнями" width="100%" />
+  <img src="assets/ny90s-divider.gif" alt="Сверкающая новогодняя гирлянда" width="100%" />
 </div>
 
 ## ✉️ Связь
