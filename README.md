@@ -1,28 +1,28 @@
 <div align="center">
-  <img src="assets/banner.png" alt="Tokyo Night Drive — 90s Japan" width="100%" />
+  <img src="assets/new-year-banner.svg" alt="С Наступающим 2027! • Артём Скопенков • FURFanTom1331FUR" width="100%" />
 </div>
 
 <br/>
 
-# Привет! Я Артём Скопенков 👋
-
 <div align="center">
+
+# Привет! Я Артём Скопенков 👋
 
 ### Студент · группа **ИС2-241-ОБ** · Web-дизайн & разработка
 
-<img src="assets/hero.png" alt="City pop sunset" width="100%" />
-
-[![GitHub](https://img.shields.io/badge/GitHub-FURFanTom1331FUR-181717?style=for-the-badge&logo=github)](https://github.com/FURFanTom1331FUR)
+[![GitHub](https://img.shields.io/badge/GitHub-FURFanTom1331FUR-0B132B?style=for-the-badge&logo=github&logoColor=F3D79C)](https://github.com/FURFanTom1331FUR)
 
 </div>
 
----
+<div align="center">
+  <img src="assets/winter-divider.svg" alt="Зимний разделитель" width="100%" />
+</div>
 
-## 🧑‍💻 Обо мне
+## ❄️ Обо мне
 
 Привет! Меня зовут **Артём Скопенков**. Я студент группы **ИС2-241-ОБ** и изучаю веб-дизайн и разработку.
 
-Здесь — моё портфолио в духе ретро-эстетики 90-х: учебные работы, сайты и приложения.
+Здесь — моё портфолио: учебные работы, сайты и приложения.
 
 - 🎓 Информационные системы
 - 🎨 Web-дизайн, вёрстка, аккуратный UI
@@ -30,40 +30,52 @@
 - 📚 Учусь на практике — от лабораторных до своих идей
 - 📼 Вайб **Японии 90-х**: неон, city pop, VHS-ностальгия
 
----
+<div align="center">
+  <img src="assets/winter-divider.svg" alt="Зимний разделитель" width="100%" />
+</div>
 
 ## 🛠️ Навыки
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-learning-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-learning-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-1C2541?style=for-the-badge&logo=html5&logoColor=F3D79C)
+![CSS3](https://img.shields.io/badge/CSS3-1C2541?style=for-the-badge&logo=css3&logoColor=BDE6FA)
+![Java](https://img.shields.io/badge/Java-1C2541?style=for-the-badge&logo=openjdk&logoColor=F3D79C)
+![Git](https://img.shields.io/badge/Git-1C2541?style=for-the-badge&logo=git&logoColor=F3D79C)
+![GitHub](https://img.shields.io/badge/GitHub-1C2541?style=for-the-badge&logo=github&logoColor=BDE6FA)
+![JavaScript](https://img.shields.io/badge/JavaScript-learning-1C2541?style=for-the-badge&logo=javascript&logoColor=F3D79C&labelColor=0B132B)
+![Python](https://img.shields.io/badge/Python-learning-1C2541?style=for-the-badge&logo=python&logoColor=BDE6FA&labelColor=0B132B)
 
----
+<div align="center">
+  <img src="assets/winter-divider.svg" alt="Зимний разделитель" width="100%" />
+</div>
 
-## 🗂 Разделы портфолио
+## 🎁 Разделы портфолио
 
 | Раздел | Репозиторий |
 |:-------|:------------|
-| Java | [Java](https://github.com/FURFanTom1331FUR/Java) |
-| Мобильная разработка | [Mobile-Development](https://github.com/FURFanTom1331FUR/Mobile-Development) |
-| Web-дизайн | [Web-Design](https://github.com/FURFanTom1331FUR/Web-Design) |
-| Тестирование ПО | [Software-Testing](https://github.com/FURFanTom1331FUR/Software-Testing) |
-| Учебные проекты | [Educational-Projects](https://github.com/FURFanTom1331FUR/Educational-Projects) |
-| Стартапы | [Startups](https://github.com/FURFanTom1331FUR/Startups) |
-| Мои проекты | [My-Projects](https://github.com/FURFanTom1331FUR/My-Projects) |
+| ☕ Java | [Java](https://github.com/FURFanTom1331FUR/Java) |
+| 📱 Мобильная разработка | [Mobile-Development](https://github.com/FURFanTom1331FUR/Mobile-Development) |
+| 🎨 Web-дизайн | [Web-Design](https://github.com/FURFanTom1331FUR/Web-Design) |
+| 🧪 Тестирование ПО | [Software-Testing](https://github.com/FURFanTom1331FUR/Software-Testing) |
+| 📚 Учебные проекты | [Educational-Projects](https://github.com/FURFanTom1331FUR/Educational-Projects) |
+| 💡 Стартапы | [Startups](https://github.com/FURFanTom1331FUR/Startups) |
+| 🚀 Мои проекты | [My-Projects](https://github.com/FURFanTom1331FUR/My-Projects) |
 
----
+<div align="center">
+  <img src="assets/winter-divider.svg" alt="Зимний разделитель" width="100%" />
+</div>
 
-## 📁 Проекты
+## 🎄 Проекты
+
+### ✨ Новое в этом сезоне
+
+| Проект | Описание |
+|:-------|:---------|
+| 🎯 [**Valorant Tracker Pro**](https://github.com/FURFanTom1331FUR/valorant-tracker-pro) | Локальный трекер матчей и статистики в Valorant с игровым оверлеем · Python, HTML, CSS, JavaScript |
 
 ### 📘 Учебные проекты
 
 <div align="center">
-  <img src="assets/section-study.png" alt="Учёба и код ночью в Токио" width="100%" />
+  <img src="assets/winter-study.svg" alt="Учебные проекты — зимняя ночь" width="100%" />
 </div>
 
 <br/>
@@ -78,7 +90,7 @@
 ### 🌐 Сайты
 
 <div align="center">
-  <img src="assets/section-websites.png" alt="Ретро-окна сайтов 90-х" width="100%" />
+  <img src="assets/winter-websites.svg" alt="Сайты — зимняя ночь" width="100%" />
 </div>
 
 <br/>
@@ -90,29 +102,34 @@
 ### 📱 Приложения
 
 <div align="center">
-  <img src="assets/section-apps.png" alt="Ретро-гаджеты и приложения" width="100%" />
+  <img src="assets/winter-apps.svg" alt="Приложения — зимняя ночь" width="100%" />
 </div>
 
 <br/>
 
 | Проект | Описание |
 |:-------|:---------|
+| [Valorant Tracker Pro](https://github.com/FURFanTom1331FUR/valorant-tracker-pro) | Трекер матчей и игровой оверлей для Valorant |
 | [Mobile-Development](https://github.com/FURFanTom1331FUR/Mobile-Development) | Мобильная разработка |
 | [My-Projects](https://github.com/FURFanTom1331FUR/My-Projects) | Личные проекты и эксперименты |
 | [Startups](https://github.com/FURFanTom1331FUR/Startups) | Идеи, MVP и стартап-эксперименты |
 
----
+<div align="center">
+  <img src="assets/winter-divider.svg" alt="Зимний разделитель" width="100%" />
+</div>
 
 ## 📊 GitHub-статистика
 
 <div align="center">
-  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=FURFanTom1331FUR&show_icons=true&theme=radical&hide_border=true" height="180" alt="GitHub stats" />
-  <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=FURFanTom1331FUR&layout=compact&theme=radical&hide_border=true" height="180" alt="Top languages" />
+  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=FURFanTom1331FUR&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B132B&title_color=F3D79C&icon_color=A9E4FF&text_color=E6EDF5" height="180" alt="GitHub stats" />
+  <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=FURFanTom1331FUR&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B132B&title_color=F3D79C&text_color=E6EDF5" height="180" alt="Top languages" />
   <br/>
-  <img src="https://streak-stats.demolab.com/?user=FURFanTom1331FUR&theme=radical&hide_border=true" height="180" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=FURFanTom1331FUR&theme=nord&hide_border=true&background=0B132B&ring=F3D79C&fire=F3D79C&currStreakLabel=F3D79C&sideLabels=E6EDF5&currStreakNum=F4F8FC&sideNums=F4F8FC&dates=B9D7EA" height="180" alt="GitHub streak" />
 </div>
 
----
+<div align="center">
+  <img src="assets/winter-divider.svg" alt="Зимний разделитель" width="100%" />
+</div>
 
 ## ✉️ Связь
 
@@ -122,10 +139,12 @@
 
 <div align="center">
 
-<img src="assets/divider.png" alt="Neon sakura street" width="100%" />
+### 🎄 С Новым 2027 годом! ❄️
+
+Желаю тепла, вдохновения и новых идей, которые обязательно получатся!
 
 ⭐️ Спасибо, что заглянул(а)!
 
-![](https://komarev.com/ghpvc/?username=FURFanTom1331FUR&style=flat-square&color=ff69b4)
+![Посетители](https://komarev.com/ghpvc/?username=FURFanTom1331FUR&style=flat-square&color=1C2541)
 
 </div>
