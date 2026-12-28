@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/new-year-banner.svg" alt="С Наступающим 2027! • Артём Скопенков • FURFanTom1331FUR" width="100%" />
+  <img src="assets/ny90s-hero.gif" alt="С Наступающим 2027 • FURFanTom1331FUR — заснеженный Токио в стиле аниме 90-х" width="100%" />
 </div>
 
 <br/>
@@ -15,7 +15,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/winter-divider.svg" alt="Зимний разделитель" width="100%" />
+  <img src="assets/ny90s-divider.gif" alt="Зимний разделитель с мерцающими огнями" width="100%" />
 </div>
 
 ## ❄️ Обо мне
@@ -31,7 +31,7 @@
 - 📼 Вайб **Японии 90-х**: неон, city pop, VHS-ностальгия
 
 <div align="center">
-  <img src="assets/winter-divider.svg" alt="Зимний разделитель" width="100%" />
+  <img src="assets/ny90s-divider.gif" alt="Зимний разделитель с мерцающими огнями" width="100%" />
 </div>
 
 ## 🛠️ Навыки
@@ -45,7 +45,7 @@
 ![Python](https://img.shields.io/badge/Python-learning-1C2541?style=for-the-badge&logo=python&logoColor=BDE6FA&labelColor=0B132B)
 
 <div align="center">
-  <img src="assets/winter-divider.svg" alt="Зимний разделитель" width="100%" />
+  <img src="assets/ny90s-divider.gif" alt="Зимний разделитель с мерцающими огнями" width="100%" />
 </div>
 
 ## 🎁 Разделы портфолио
@@ -61,7 +61,7 @@
 | 🚀 Мои проекты | [My-Projects](https://github.com/FURFanTom1331FUR/My-Projects) |
 
 <div align="center">
-  <img src="assets/winter-divider.svg" alt="Зимний разделитель" width="100%" />
+  <img src="assets/ny90s-divider.gif" alt="Зимний разделитель с мерцающими огнями" width="100%" />
 </div>
 
 ## 🎄 Проекты
@@ -75,7 +75,7 @@
 ### 📘 Учебные проекты
 
 <div align="center">
-  <img src="assets/winter-study.svg" alt="Учебные проекты — зимняя ночь" width="100%" />
+  <img src="assets/ny90s-projects.gif" alt="Уютная комната с ретро-компьютером и видом на зимний Токио" width="100%" />
 </div>
 
 <br/>
@@ -90,7 +90,7 @@
 ### 🌐 Сайты
 
 <div align="center">
-  <img src="assets/winter-websites.svg" alt="Сайты — зимняя ночь" width="100%" />
+  <img src="assets/ny90s-websites.gif" alt="Ретро-магазин пластинок на заснеженной улице Токио" width="100%" />
 </div>
 
 <br/>
@@ -102,7 +102,7 @@
 ### 📱 Приложения
 
 <div align="center">
-  <img src="assets/winter-apps.svg" alt="Приложения — зимняя ночь" width="100%" />
+  <img src="assets/ny90s-games.gif" alt="Японский храм в снежную новогоднюю ночь с фейерверками" width="100%" />
 </div>
 
 <br/>
@@ -115,7 +115,7 @@
 | [Startups](https://github.com/FURFanTom1331FUR/Startups) | Идеи, MVP и стартап-эксперименты |
 
 <div align="center">
-  <img src="assets/winter-divider.svg" alt="Зимний разделитель" width="100%" />
+  <img src="assets/ny90s-divider.gif" alt="Зимний разделитель с мерцающими огнями" width="100%" />
 </div>
 
 ## 📊 GitHub-статистика
@@ -128,7 +128,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/winter-divider.svg" alt="Зимний разделитель" width="100%" />
+  <img src="assets/ny90s-divider.gif" alt="Зимний разделитель с мерцающими огнями" width="100%" />
 </div>
 
 ## ✉️ Связь
@@ -136,6 +136,12 @@
 Хочешь обсудить проект или учёбу — пиши через GitHub:
 
 👉 [github.com/FURFanTom1331FUR](https://github.com/FURFanTom1331FUR)
+
+<div align="center">
+  <img src="assets/ny90s-footer.gif" alt="Зимняя железнодорожная платформа в Токио под падающим снегом" width="100%" />
+</div>
+
+<br/>
 
 <div align="center">
 
